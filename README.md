@@ -33,6 +33,7 @@ chibiweb/
 │   ├─ menu.html        下層ページの見本（表・箇条書き・注意書き）
 │   ├─ about.html       下層ページの見本（情報リスト・見出し・引用）
 │   ├─ news.html        お知らせ一覧ページの見本
+│   ├─ chibiweb.html    chibiwebの解説ページ（自分のサイトに使うときは消す）
 │   ├─ site.json        サイト名・ロゴ・メニュー・コピーライト
 │   ├─ assets/
 │   │   ├─ style.css    見た目（色や文字は先頭の変数で変える）

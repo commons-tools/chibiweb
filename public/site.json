@@ -7,7 +7,13 @@
     { "label": "パンのご案内", "href": "/menu.html" },
     { "label": "アクセス", "href": "/#access" },
     { "label": "お店について", "href": "/about.html" },
-    { "label": "お知らせ", "href": "/news.html" }
+    { "label": "お知らせ", "href": "/news.html" },
+    { "label": "chibiwebとは", "href": "/chibiweb.html" }
   ],
-  "copyright": "Komugisha"
+  "copyright": "Komugisha",
+  "publisher": {
+    "label": "編集・発行",
+    "name": "となり編集室",
+    "href": "https://tonari.piemx.net/"
+  }
 }

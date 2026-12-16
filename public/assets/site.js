@@ -5,7 +5,7 @@
  *   <site-footer></site-footer>
  *   <script src="/assets/site.js" defer></script>
  *
- * 中身は site.json に書く（ロゴ・メニュー・コピーライト）。
+ * 中身は site.json に書く（ロゴ・メニュー・コピーライトか発行元）。
  * データ（site.json）と見た目（この部品）は分けておく。
  * v0.1 はスマホファースト：画面の広さにかかわらずハンバーガーメニュー。
  */
@@ -97,7 +97,16 @@
       var self = this;
       configPromise.then(function (cfg) {
         self.innerHTML = '';
-        var p = el('p', { class: 'sf-copy' }, 'Copyright © ' + new Date().getFullYear() + ' ' + (cfg.copyright || cfg.name));
+        var p = el('p', { class: 'sf-copy' });
+        var pub = cfg.publisher;
+        if (pub && pub.name) {
+          // 発行元があれば、コピーライトの代わりに「編集・発行：名前」を出す
+          p.append((pub.label || '編集・発行') + '：');
+          p.append(pub.href ? el('a', { href: pub.href }, pub.name) : pub.name);
+          if (pub.note) p.append(pub.note);
+        } else {
+          p.textContent = 'Copyright © ' + new Date().getFullYear() + ' ' + (cfg.copyright || cfg.name);
+        }
         self.appendChild(p);
       }).catch(function () {});
     }

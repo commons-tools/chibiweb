@@ -229,6 +229,7 @@ GET api.php?channel=info&id=2026-11-07-a1b2c3
 - `logo` が空ならサイト名を文字で出す
 - メニューは、いま開いているページに `aria-current="page"` をつける（`#` つきのリンクは対象外）
 - フッターは `Copyright © 年 copyright` を出す。年は自動
+- `publisher`（任意）があると、コピーライトの代わりに「`label`：`name``note`」を出す。`href` があれば `name` がリンクになる。`label` を省くと「編集・発行」
 
 ## 8. セキュリティについて知っておくこと
 
