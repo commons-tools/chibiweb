@@ -10,3 +10,6 @@ public/news/data/_trash/
 # 写真の元データ（重いので入れない。README.txt だけ残す）
 photos/*
 !photos/README.txt
+
+# Google Search Console の確認用ファイル（持ち主ごとに違う。ひな形に入れて配らない）
+public/google*.html

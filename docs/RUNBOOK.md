@@ -108,6 +108,7 @@ chibiwebで、お客さん（小さなお店や団体）のサイトを作って
   - `channels`：お知らせの種類。見本の「パン教室」は、お店に合わせて名前を変えるか消す
 - [ ] 見本のお知らせを消す：`public/news/data/` の中の、こむぎ舎の `.md` ファイル
 - [ ] 解説ページを消す：`public/chibiweb.html` と `public/assets/img/admin-edit.webp`。`site.json` のメニューの「chibiwebとは」と、`index.html` の「この見本サイトについて」も消す
+- [ ] `public/sitemap.xml` と `public/robots.txt` のURLを、自分のサイトのものに書きかえる。ページを足したり消したりしたら、`sitemap.xml` も直す
 - [ ] `public/` の**中身**を、サブドメインのフォルダにアップロードする（`public` フォルダごとではない）
 - [ ] `https://サブドメイン/news/admin/` を開き、合言葉とパスワードを入れる。**パスワードは、できればお客さん本人にその場で決めてもらう**
 

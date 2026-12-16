@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 見本サイトのURL。自分のサイトに使うときは、ドメインとページを書きかえる -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://chibiweb.piemx.net/</loc></url>
+  <url><loc>https://chibiweb.piemx.net/chibiweb.html</loc></url>
+  <url><loc>https://chibiweb.piemx.net/menu.html</loc></url>
+  <url><loc>https://chibiweb.piemx.net/about.html</loc></url>
+  <url><loc>https://chibiweb.piemx.net/news.html</loc></url>
+</urlset>

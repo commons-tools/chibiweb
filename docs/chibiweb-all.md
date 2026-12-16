@@ -68,6 +68,8 @@ chibiweb/
 │   ├─ news.html        お知らせ一覧ページの見本
 │   ├─ chibiweb.html    chibiwebの解説ページ（自分のサイトに使うときは消す）
 │   ├─ site.json        サイト名・ロゴ・メニュー・コピーライト
+│   ├─ sitemap.xml      検索エンジンに渡すページの一覧（URLを書きかえて使う）
+│   ├─ robots.txt       検索エンジンへの案内（URLを書きかえて使う）
 │   ├─ assets/
 │   │   ├─ style.css    見た目（色や文字は先頭の変数で変える）
 │   │   ├─ site.js      ヘッダー・フッターの部品
@@ -1288,6 +1290,7 @@ chibiwebで、お客さん（小さなお店や団体）のサイトを作って
   - `channels`：お知らせの種類。見本の「パン教室」は、お店に合わせて名前を変えるか消す
 - [ ] 見本のお知らせを消す：`public/news/data/` の中の、こむぎ舎の `.md` ファイル
 - [ ] 解説ページを消す：`public/chibiweb.html` と `public/assets/img/admin-edit.webp`。`site.json` のメニューの「chibiwebとは」と、`index.html` の「この見本サイトについて」も消す
+- [ ] `public/sitemap.xml` と `public/robots.txt` のURLを、自分のサイトのものに書きかえる。ページを足したり消したりしたら、`sitemap.xml` も直す
 - [ ] `public/` の**中身**を、サブドメインのフォルダにアップロードする（`public` フォルダごとではない）
 - [ ] `https://サブドメイン/news/admin/` を開き、合言葉とパスワードを入れる。**パスワードは、できればお客さん本人にその場で決めてもらう**
 

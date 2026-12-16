@@ -35,6 +35,8 @@ chibiweb/
 │   ├─ news.html        お知らせ一覧ページの見本
 │   ├─ chibiweb.html    chibiwebの解説ページ（自分のサイトに使うときは消す）
 │   ├─ site.json        サイト名・ロゴ・メニュー・コピーライト
+│   ├─ sitemap.xml      検索エンジンに渡すページの一覧（URLを書きかえて使う）
+│   ├─ robots.txt       検索エンジンへの案内（URLを書きかえて使う）
 │   ├─ assets/
 │   │   ├─ style.css    見た目（色や文字は先頭の変数で変える）
 │   │   ├─ site.js      ヘッダー・フッターの部品
